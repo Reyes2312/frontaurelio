@@ -1,0 +1,134 @@
+/* Estilos globales */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+main {
+  padding: 20px;
+}
+
+/* Contenedor */
+.container {
+  position: relative;
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  z-index: 1;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.logo-highlight {
+  color: #f97316;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+  font-size: 15px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  color: #f97316;
+}
+
+/* BOTÓN CTA */
+.cta {
+  background: #f97316;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.cta:hover {
+  background: #ea580c;
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 60px 0 100px;
+  position: relative;
+  z-index: 2;
+}
+
+.text {
+  max-width: 500px;
+}
+
+.title {
+  font-size: 60px;
+  color: #f97316;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* IMAGEN TENIS */
+.image {
+  display: flex;
+  justify-content: center;
+}
+.image img {
+  width: 500px; /* más grande */
+  filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.35));
+  user-select: none;
+}
+
+/* FONDOS */
+.background-diagonal {
+  position: absolute;
+  right: -20%;
+  top: -25%;
+  width: 80%;
+  height: 160%;
+  background: #f97316;
+  transform: rotate(-36deg);
+  z-index: 0;
+}
+
+.background-gray {
+  position: absolute;
+  right: 5%;
+  bottom: -10%;
+  width: 45%;
+  height: 50%;
+  background: #e5e7eb;
+  transform: rotate(-36deg);
+  z-index: 0;
+}

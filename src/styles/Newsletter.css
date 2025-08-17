@@ -1,0 +1,40 @@
+.newsletter {
+  background: #fff8f0;
+  padding: 60px 10vw;
+  text-align: center;
+  border-radius: 20px;
+  margin: 60px 10vw;
+}
+
+.newsletter h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.newsletter input {
+  padding: 12px 20px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  min-width: 250px;
+}
+
+.newsletter button {
+  padding: 12px 25px;
+  background: #f97316;
+  border: none;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.newsletter button:hover {
+  background: #ff5c00;
+}
